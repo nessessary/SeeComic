@@ -44,7 +44,7 @@ Windows下看漫画的工具软件， 主要操作兼容MangaMeeya, （ MM足够
 
 ### 下载
   - github为唯一发布页，无任何推广， 纯粹是基于爱好开发， 永久免费软件。
-  - 请慎重下载，该软件不是MangaMeeya的完全替代， 请仔细看特性再下载，没有的都是不支持的. 免费软件， 不喜勿喷！
+  - 该软件不是MangaMeeya的完全替代， 请仔细看特性再下载，没有的都是不支持的。
   - 只在作者机器上测试通过， 不保证在用户机器上能正常运行， 有bug可提issues
   - <a href="https://pan.baidu.com/s/1Td2vJHmX-yahTPOfYMi2Kg?pwd=9bm1" target="_blank" style="
     -webkit-tap-highlight-color: rgba(18,18,18,0);
